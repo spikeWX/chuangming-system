@@ -1,0 +1,335 @@
+{
+  "schemaVersion": "1.2.0",
+  "designBaseline": {
+    "width": 375,
+    "height": 812,
+    "unit": "CSS px",
+    "rpxWidth": 750
+  },
+  "color": {
+    "brand": {
+      "technologyBlue": "#2563EB",
+      "deepBlue": "#153B75",
+      "cyanBlue": "#06B6D4",
+      "mistWhite": "#F3F6FA",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "page": "#F3F6FA",
+      "surface": "#FFFFFF",
+      "section": "#EDF2F8"
+    },
+    "text": {
+      "heading": "#153B75",
+      "body": "#263D57",
+      "secondary": "#52657B",
+      "placeholder": "#52657B",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "divider": "#D8E2EF",
+      "control": "#788CA4",
+      "focus": "#2563EB"
+    },
+    "action": {
+      "primary": "#2563EB",
+      "pressed": "#1D4ED8",
+      "secondaryPressed": "#EAF1FF",
+      "disabledBackground": "#E6ECF4",
+      "disabledForeground": "#52657B",
+      "danger": "#B91C1C",
+      "dangerPressed": "#991B1B"
+    },
+    "status": {
+      "neutral": {
+        "fg": "#465B74",
+        "bg": "#EDF2F8"
+      },
+      "info": {
+        "fg": "#1D4ED8",
+        "bg": "#EAF1FF"
+      },
+      "success": {
+        "fg": "#166534",
+        "bg": "#EAF7EE"
+      },
+      "warning": {
+        "fg": "#854D0E",
+        "bg": "#FFF3D6"
+      },
+      "error": {
+        "fg": "#991B1B",
+        "bg": "#FDEBEC"
+      }
+    },
+    "feedback": {
+      "mask": "rgba(21, 59, 117, 0.55)",
+      "skeleton": "#D8E2EF"
+    }
+  },
+  "typography": {
+    "family": "'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif",
+    "roles": {
+      "display": {
+        "fontSize": 32,
+        "lineHeight": 42,
+        "weight": 700
+      },
+      "pageTitle": {
+        "fontSize": 24,
+        "lineHeight": 34,
+        "weight": 700
+      },
+      "sectionTitle": {
+        "fontSize": 20,
+        "lineHeight": 28,
+        "weight": 700
+      },
+      "control": {
+        "fontSize": 16,
+        "lineHeight": 24,
+        "weight": 600
+      },
+      "body": {
+        "fontSize": 16,
+        "lineHeight": 24,
+        "weight": 400
+      },
+      "detail": {
+        "fontSize": 14,
+        "lineHeight": 22,
+        "weight": 400
+      },
+      "caption": {
+        "fontSize": 13,
+        "lineHeight": 20,
+        "weight": 400
+      },
+      "label": {
+        "fontSize": 12,
+        "lineHeight": 18,
+        "weight": 600
+      }
+    }
+  },
+  "size": {
+    "space": {
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40
+    },
+    "radius": {
+      "label": 6,
+      "control": 12,
+      "card": 16,
+      "dialog": 20,
+      "pill": 999
+    },
+    "layout": {
+      "gutter": 20,
+      "top": 16,
+      "bottom": 24,
+      "sectionGap": 24,
+      "contentMaxWidth": 480,
+      "touchTargetMin": 44
+    }
+  },
+  "components": {
+    "loginScreen": {
+      "unit": "rpx",
+      "copy": {
+        "slogan": "创你所思，明你所想",
+        "chinese": "创明工作室（智慧物联创新协会）"
+      },
+      "asset": {
+        "slogan": "01-Logo/cm-slogan-art.png",
+        "logo": "01-Logo/cm-logo-transparent.png"
+      },
+      "background": { "top": "#EFF4FD", "bottom": "#FFFFFF", "orbit": "#D1E2FB", "orbitNode": "#CDE8F7" },
+      "brand": {
+        "topSpace": 46,
+        "sloganWidth": 630,
+        "sloganHeight": 85,
+        "sloganToLogo": 136,
+        "logoContainer": 276,
+        "logoImage": 296,
+        "logoRadius": 64,
+        "logoBorder": "#D8E4F5",
+        "logoToName": 54,
+        "nameFontSize": 38,
+        "nameLineHeight": 54,
+        "nameWeight": 700,
+        "nameColor": "#102B62"
+      },
+      "action": {
+        "gutter": 42,
+        "maxWidthPx": 420,
+        "height": 96,
+        "radius": 22,
+        "size": 34,
+        "consentGap": 24,
+        "consentMinHeightPx": 44,
+        "checkboxSize": 36,
+        "consentSize": 24,
+        "bottomSpace": 100
+      },
+      "compact": { "maxHeightPx": 700, "topSpace": 24, "sloganToLogo": 70, "logoToName": 34, "bottomSpace": 38 }
+    },
+    "brandIdentity": {
+      "unit": "rpx",
+      "copy": {
+        "chinese": "创明工作室（智慧物联创新协会）",
+        "primary": "Chuangming",
+        "descriptor": "STUDIO",
+        "tagline": "创你所思，明你所想"
+      },
+      "fontFamily": ["CM Manrope", "Manrope", "Inter", "-apple-system", "BlinkMacSystemFont", "system-ui", "Segoe UI", "Roboto", "Arial", "sans-serif"],
+      "chinese": { "color": "#153B75", "fontSize": 40, "lineHeight": 56, "weight": 700 },
+      "primary": { "color": "#102B62", "fontSize": 58, "lineHeight": 72, "weight": 700, "tracking": -1 },
+      "descriptor": { "color": "#667E9F", "fontSize": 20, "lineHeight": 28, "weight": 500, "tracking": 9 },
+      "rule": { "color": "#A8B9CF", "width": 64, "height": 2, "gap": 16 },
+      "tagline": { "color": "#52657B", "fontSize": 28, "lineHeight": 44, "weight": 400, "tracking": 1.4 },
+      "gap": { "afterChinese": 16, "afterPrimary": 8, "afterDescriptor": 28 }
+    },
+    "button": {
+      "height": 48,
+      "compactHeight": 44,
+      "horizontalPadding": 16,
+      "iconSize": 20,
+      "spinnerSize": 16,
+      "gap": 8,
+      "variants": [
+        "primary",
+        "secondary",
+        "ghost",
+        "danger"
+      ],
+      "states": [
+        "default",
+        "pressed",
+        "loading",
+        "disabled"
+      ]
+    },
+    "field": {
+      "height": 48,
+      "horizontalPadding": 12,
+      "labelGap": 8,
+      "messageGap": 4,
+      "groupGap": 16,
+      "borderWidth": 1,
+      "focusRingWidth": 1,
+      "textareaMinHeight": 104,
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "error",
+        "disabled"
+      ]
+    },
+    "card": {
+      "padding": 16,
+      "gap": 8,
+      "stackGap": 12,
+      "borderWidth": 1
+    },
+    "topNav": {
+      "contentHeight": 44,
+      "controlSize": 44,
+      "capsuleGap": 8,
+      "titleSize": 16,
+      "titleLineHeight": 24
+    },
+    "tabBar": {
+      "contentHeight": 50,
+      "iconSize": 24,
+      "iconAssetSize": 81,
+      "labelSize": 11,
+      "labelLineHeight": 16,
+      "iconLabelGap": 2,
+      "items": [
+        {
+          "id": "home",
+          "label": "首页"
+        },
+        {
+          "id": "project",
+          "label": "项目"
+        },
+        {
+          "id": "calendar",
+          "label": "活动"
+        },
+        {
+          "id": "user",
+          "label": "我的"
+        }
+      ]
+    },
+    "tag": {
+      "height": 24,
+      "horizontalPadding": 8,
+      "verticalPadding": 3,
+      "textSize": 12,
+      "lineHeight": 18
+    },
+    "dialog": {
+      "maxWidth": 320,
+      "gutter": 24,
+      "padding": 20,
+      "actionGap": 12,
+      "actionHeight": 44,
+      "zIndex": 1000
+    },
+    "toast": {
+      "durationMs": 2200,
+      "maxWidth": 320,
+      "minHeight": 44,
+      "horizontalPadding": 12,
+      "verticalPadding": 10,
+      "gap": 8,
+      "zIndex": 1100
+    },
+    "pageState": {
+      "padding": 24,
+      "iconSize": 48,
+      "gap": 8,
+      "actionOffset": 8,
+      "skeletonLineHeight": 12,
+      "skeletonGap": 8
+    }
+  },
+  "icons": {
+    "viewBox": "0 0 24 24",
+    "liveArea": 20,
+    "strokeWidth": 2,
+    "strokeLinecap": "round",
+    "strokeLinejoin": "round",
+    "defaultColor": "#153B75",
+    "selectedColor": "#2563EB",
+    "disabledOpacity": 0.35,
+    "names": {
+      "home": "首页",
+      "project": "项目",
+      "calendar": "活动",
+      "chart": "成长",
+      "user": "成员",
+      "chevron-left": "返回",
+      "chevron-right": "前往",
+      "close": "关闭",
+      "search": "搜索",
+      "check": "完成",
+      "info": "提示",
+      "warning": "警告",
+      "alert": "错误",
+      "inbox": "空数据",
+      "reload": "重试"
+    }
+  }
+}

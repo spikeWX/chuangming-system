@@ -1,0 +1,202 @@
+// 页面尺寸对应 Design Tokens 的 components.loginScreen。
+$ink: #102b62;
+$blue: #2563eb;
+$muted: #52657b;
+$error: #991b1b;
+
+.cm-login-screen {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(180deg, #eff4fd 0%, #f3f7fd 30%, #fff 66%);
+  color: $ink;
+  font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+
+.cm-login-screen::before {
+  position: absolute;
+  top: 344rpx;
+  left: 0;
+  width: 100%;
+  height: 240rpx;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 375 120'%3E%3Cpath d='M-12 108C88 23 246 -28 380 26' stroke='%23D1E2FB' stroke-width='1' fill='none'/%3E%3Ccircle cx='233' cy='5' r='3' fill='%23CDE8F7'/%3E%3Cpath d='M351 54l30-16' stroke='%23D4EDF9' stroke-width='1' fill='none'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  pointer-events: none;
+  content: '';
+}
+
+.cm-login-screen__brand {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  padding: 46rpx 24rpx 0;
+}
+
+.cm-login-screen__slogan { display: block; width: 630rpx; height: 85rpx; max-width: 100%; }
+.cm-login-screen__logo-plate {
+  box-sizing: border-box;
+  display: flex;
+  width: 276rpx;
+  height: 276rpx;
+  align-items: center;
+  justify-content: center;
+  margin-top: 136rpx;
+  border: 1px solid #d8e4f5;
+  border-radius: 64rpx;
+  background: #fff;
+}
+
+.cm-login-screen__logo { display: block; width: 296rpx; height: 296rpx; flex: 0 0 296rpx; }
+.cm-login-screen__name {
+  margin-top: 54rpx;
+  color: $ink;
+  font-size: 38rpx;
+  font-weight: 700;
+  line-height: 54rpx;
+  text-align: center;
+}
+
+.cm-login-screen__actions {
+  position: relative;
+  box-sizing: border-box;
+  width: calc(100% - 84rpx);
+  max-width: 420px;
+  margin-top: auto;
+  padding-bottom: 100rpx;
+}
+
+.cm-login-screen__feedback {
+  display: flex;
+  min-height: 52px;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 0 12px;
+  box-sizing: border-box;
+}
+
+.cm-login-screen__error {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #fdebec;
+  color: $error;
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.cm-login-screen__submit {
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  min-height: 96rpx;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 22rpx;
+  background: $blue;
+  color: #fff;
+  font-family: inherit;
+  font-size: 34rpx;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.cm-login-screen__submit::after,
+.cm-login-screen__check-hit::after { border: 0; }
+.cm-login-screen__submit.is-pressed { background: #1d4ed8; }
+.cm-login-screen__submit.is-disabled { background: #e6ecf4; color: $muted; }
+.cm-login-screen__spinner {
+  box-sizing: border-box;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: cm-login-spin 800ms linear infinite;
+}
+
+@keyframes cm-login-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cm-login-screen__spinner { animation: none; } }
+
+.cm-login-screen__consent {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24rpx;
+}
+
+.cm-login-screen__check-hit {
+  position: relative;
+  left: -2px;
+  display: flex;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.cm-login-screen__check-box {
+  position: relative;
+  box-sizing: border-box;
+  width: 36rpx;
+  height: 36rpx;
+  border: 1px solid #788ca4;
+  border-radius: 8rpx;
+  background: #fff;
+}
+
+.cm-login-screen__check-box.is-checked { border-color: $blue; background: $blue; }
+.cm-login-screen__check-box.is-invalid { border-color: $error; }
+.cm-login-screen__check-box.is-checked::after {
+  position: absolute;
+  top: 7rpx;
+  left: 10rpx;
+  width: 9rpx;
+  height: 15rpx;
+  transform: rotate(42deg);
+  border: solid #fff;
+  border-width: 0 3rpx 3rpx 0;
+  content: '';
+}
+
+.cm-login-screen__consent-copy {
+  color: $muted;
+  font-size: 24rpx;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.cm-login-screen__link { color: $blue; font-weight: 600; }
+.cm-login-screen__hint {
+  min-height: 24px;
+  color: $error;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
+}
+
+@media (max-width: 344px) {
+  .cm-login-screen__submit { min-height: 44px; }
+}
+
+@media (max-height: 700px) {
+  .cm-login-screen::before { top: 250rpx; }
+  .cm-login-screen__brand { padding-top: 24rpx; }
+  .cm-login-screen__logo-plate { margin-top: 70rpx; }
+  .cm-login-screen__name { margin-top: 34rpx; }
+  .cm-login-screen__actions { padding-bottom: 38rpx; }
+}

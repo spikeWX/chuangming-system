@@ -1,0 +1,74 @@
+@use './brand-identity-font';
+
+// 数值对应 design-tokens.json 的 components.brandIdentity。
+$cm-brand-primary: #102b62;
+$cm-brand-descriptor: #667e9f;
+$cm-brand-rule: #a8b9cf;
+$cm-brand-english-font: 'CM Manrope', Manrope, Inter, -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, Arial, sans-serif;
+
+.cm-brand-identity {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.cm-brand-identity__chinese,
+.cm-brand-identity__primary,
+.cm-brand-identity__tagline {
+  display: block;
+}
+
+.cm-brand-identity__chinese {
+  color: #153b75;
+  font-size: 40rpx;
+  font-weight: 700;
+  line-height: 56rpx;
+}
+
+.cm-brand-identity__primary {
+  margin-top: 16rpx;
+  color: $cm-brand-primary;
+  font-family: $cm-brand-english-font;
+  font-size: 58rpx;
+  font-weight: 700;
+  letter-spacing: -1rpx;
+  line-height: 72rpx;
+  white-space: nowrap;
+}
+
+.cm-brand-identity__studio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8rpx;
+}
+
+.cm-brand-identity__descriptor {
+  margin: 0 16rpx;
+  padding-left: 9rpx;
+  color: $cm-brand-descriptor;
+  font-family: $cm-brand-english-font;
+  font-size: 20rpx;
+  font-weight: 500;
+  letter-spacing: 9rpx;
+  line-height: 28rpx;
+  white-space: nowrap;
+}
+
+.cm-brand-identity__rule {
+  flex: 0 0 64rpx;
+  width: 64rpx;
+  height: 2rpx;
+  background: $cm-brand-rule;
+}
+
+.cm-brand-identity__tagline {
+  margin-top: 28rpx;
+  color: #52657b;
+  font-size: 28rpx;
+  font-weight: 400;
+  letter-spacing: 1.4rpx;
+  line-height: 44rpx;
+}

@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "project": "https://flow.google.com/project/abd17045-5f73-40c6-b1e2-7436a06ddcc0",
+  "balanceBefore": 1002,
+  "previousProjectSpend": 24,
+  "quote": {
+    "selected": [
+      "Video",
+      "Frames",
+      "9:16",
+      "720p",
+      "x1"
+    ],
+    "model": "Omni 1.2 Flash",
+    "price": "24 credits",
+    "duration": "8s",
+    "referenceCount": 1,
+    "referenceExists": true,
+    "emptyEnd": true
+  },
+  "reference": "brand-video/assets/scene-01-end-frame.png",
+  "at": "2026-11-30T02:59:17.617Z",
+  "firstResult": "https://flow.google.com/project/abd17045-5f73-40c6-b1e2-7436a06ddcc0/edit/6bab3a37-c316-431d-90ff-480af0e2ad16",
+  "balanceAfterFirst": 978,
+  "firstCreditsCharged": 24,
+  "firstActualReference": "brand-video/assets/scene-01-start-frame.png",
+  "firstReview": "Rejected due to visible discontinuity at the opening. Flow history ingredient thumbnail matched the previous scene start asset.",
+  "retry": {
+    "balanceBefore": 978,
+    "quote": {
+      "selected": [
+        "Video",
+        "Frames",
+        "9:16",
+        "720p",
+        "x1"
+      ],
+      "model": "Omni 1.2 Flash",
+      "price": "24 credits",
+      "duration": "8s",
+      "referenceCount": 1,
+      "matchesTail": true,
+      "emptyEnd": true,
+      "preexistingVideoCount": 2
+    },
+    "reference": "brand-video/assets/scene-01-end-frame.png",
+    "at": "2026-11-30T03:03:33.553Z",
+    "result": "https://flow.google.com/project/abd17045-5f73-40c6-b1e2-7436a06ddcc0/edit/9a188b5c-c479-45c9-9a6f-35ab110a2c21",
+    "balanceAfter": 954,
+    "creditsCharged": 24,
+    "historyVerifiedReference": true,
+    "review": "Accepted. Continuity checked on the 16-second joined preview."
+  },
+  "creditsCharged": 48,
+  "submissions": 2,
+  "projectSpend": 72,
+  "balanceAfter": 954,
+  "deliveredTake": 2,
+  "deliverable": "brand-video/clips/scene-02.mp4",
+  "preview": "brand-video/clips/preview/scene-01-02-preview.mp4"
+}

@@ -1,0 +1,8 @@
+# Local system files, dependencies, and credentials
+.DS_Store
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key

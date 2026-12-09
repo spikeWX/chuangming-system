@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "project": "https://flow.google.com/project/abd17045-5f73-40c6-b1e2-7436a06ddcc0",
+  "balanceBefore": 1026,
+  "quote": {
+    "selected": [
+      "Video",
+      "Frames",
+      "9:16",
+      "720p",
+      "x1"
+    ],
+    "model": "Omni 1.2 Flash",
+    "price": "24 credits",
+    "duration": "8s",
+    "referenceCount": 1
+  },
+  "reference": "brand-video/assets/scene-01-start-frame.png",
+  "at": "2026-11-30T02:44:48.382Z",
+  "balanceAfter": 1002,
+  "creditsCharged": 24,
+  "submissions": 1,
+  "result": "https://flow.google.com/project/abd17045-5f73-40c6-b1e2-7436a06ddcc0/edit/feb262a3-67d4-45f0-bc56-83099bee1d78",
+  "deliverable": "brand-video/clips/scene-01.mp4"
+}

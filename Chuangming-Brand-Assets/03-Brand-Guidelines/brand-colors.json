@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "brand": {
+    "name": "创明工作室（智慧物联创新协会）",
+    "nameEn": "CHUANGMING STUDIO",
+    "shortName": "CM"
+  },
+  "colorSpace": "sRGB",
+  "colors": {
+    "technologyBlue": {
+      "name": "科技蓝",
+      "hex": "#2563EB",
+      "rgb": [
+        37,
+        99,
+        235
+      ],
+      "role": "主色",
+      "usage": "标准标志的 CM 主体、主操作按钮、选中状态。"
+    },
+    "deepBlue": {
+      "name": "深蓝色",
+      "hex": "#153B75",
+      "rgb": [
+        21,
+        59,
+        117
+      ],
+      "role": "主色",
+      "usage": "品牌字标与正文、深蓝单色标志、深色底板。"
+    },
+    "cyanBlue": {
+      "name": "青蓝色",
+      "hex": "#06B6D4",
+      "rgb": [
+        6,
+        182,
+        212
+      ],
+      "role": "辅助色",
+      "usage": "标志连接轨迹与节点、重点数据图形、装饰线。"
+    },
+    "mistWhite": {
+      "name": "浅灰白",
+      "hex": "#F3F6FA",
+      "rgb": [
+        243,
+        246,
+        250
+      ],
+      "role": "背景色",
+      "usage": "页面或图文底板、分组背景。"
+    },
+    "white": {
+      "name": "纯白色",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "基础色",
+      "usage": "标准标志白底、卡片、反白标志。"
+    }
+  },
+  "monochromeVariant": {
+    "black": {
+      "name": "纯黑单色",
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "usage": "单色标志、单色印刷"
+    }
+  },
+  "decorativeOpacity": {
+    "min": 0.08,
+    "max": 0.12
+  }
+}
