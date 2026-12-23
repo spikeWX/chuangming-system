@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "path": "pages/projects/index",
+      "style": { "navigationBarTitleText": "创明系统" }
+    },
+    {
+      "path": "pages/projects/detail",
+      "style": { "navigationBarTitleText": "项目详情" }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/legal/document",
+      "style": { "navigationBarTitleText": "协议文本" }
+    },
+    {
+      "path": "pages/applications/apply",
+      "style": { "navigationBarTitleText": "申请参与" }
+    },
+    {
+      "path": "pages/applications/mine",
+      "style": { "navigationBarTitleText": "我的申请" }
+    },
+    {
+      "path": "pages/applications/review",
+      "style": { "navigationBarTitleText": "处理申请" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F3F6FA",
+    "backgroundColor": "#F3F6FA"
+  }
+}

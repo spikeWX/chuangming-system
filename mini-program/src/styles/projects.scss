@@ -1,0 +1,213 @@
+@use '../../../Chuangming-Brand-Assets/04-UI-Design-System/ui-styles' as cm;
+
+page {
+  background: cm.$cm-background-page;
+  color: cm.$cm-text-body;
+  font-family: cm.$cm-font-family;
+  font-size: cm.$cm-font-body-size;
+  line-height: cm.$cm-font-body-line;
+}
+
+.cm-project-page {
+  padding-bottom: calc(#{cm.$cm-layout-bottom} + env(safe-area-inset-bottom));
+}
+
+.cm-project-brand {
+  display: flex;
+  align-items: center;
+  padding: cm.$cm-space-2 cm.$cm-space-4;
+  border-left: 3px solid cm.$cm-brand-technology-blue;
+}
+
+.cm-project-brand-logo {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  margin-right: cm.$cm-space-3;
+}
+
+.cm-project-brand-name {
+  display: block;
+  color: cm.$cm-text-heading;
+  font-size: cm.$cm-font-control-size;
+  font-weight: 700;
+  line-height: cm.$cm-font-control-line;
+}
+
+.cm-project-list-header {
+  margin: cm.$cm-space-6 0 cm.$cm-space-4;
+}
+
+.cm-project-text,
+.cm-project-note {
+  display: block;
+}
+
+.cm-project-note {
+  margin-top: cm.$cm-space-1;
+  color: cm.$cm-text-secondary;
+}
+
+.cm-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: cm.$cm-space-2;
+}
+
+.cm-project-tag {
+  flex-shrink: 0;
+  padding: cm.$cm-tag-vertical-padding cm.$cm-tag-horizontal-padding;
+  border-radius: cm.$cm-radius-label;
+  background: cm.$cm-status-neutral-bg;
+  color: cm.$cm-status-neutral-fg;
+  font-size: cm.$cm-font-label-size;
+  font-weight: cm.$cm-font-label-weight;
+  line-height: cm.$cm-font-label-line;
+}
+
+.cm-project-tag--done {
+  background: cm.$cm-status-success-bg;
+  color: cm.$cm-status-success-fg;
+}
+
+.cm-project-tag--active {
+  background: cm.$cm-status-info-bg;
+  color: cm.$cm-status-info-fg;
+}
+
+.cm-project-tag--test {
+  background: cm.$cm-status-warning-bg;
+  color: cm.$cm-status-warning-fg;
+}
+
+.cm-project-tag--reject {
+  background: cm.$cm-status-error-bg;
+  color: cm.$cm-status-error-fg;
+}
+
+.cm-project-link--pressed {
+  background: cm.$cm-action-secondary-pressed;
+}
+
+.cm-project-link-title,
+.cm-project-overview-title {
+  margin-top: cm.$cm-space-3;
+}
+
+.cm-project-link-footer,
+.cm-project-milestone-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: cm.$cm-space-2;
+}
+
+.cm-project-link-footer {
+  margin-top: cm.$cm-space-4;
+  padding-top: cm.$cm-space-3;
+  border-top: 1px solid cm.$cm-border-divider;
+}
+
+.cm-project-link-action {
+  color: cm.$cm-status-info-fg;
+  font-size: cm.$cm-font-caption-size;
+  font-weight: cm.$cm-font-label-weight;
+  line-height: cm.$cm-font-caption-line;
+}
+
+.cm-project-overview-title {
+  margin-bottom: cm.$cm-space-2;
+}
+
+.cm-project-overview-stage {
+  display: block;
+  margin-top: cm.$cm-space-4;
+  color: cm.$cm-status-info-fg;
+  font-size: cm.$cm-font-detail-size;
+  font-weight: cm.$cm-font-label-weight;
+  line-height: cm.$cm-font-detail-line;
+}
+
+.cm-project-milestone {
+  margin-top: cm.$cm-space-3;
+  padding-top: cm.$cm-space-3;
+  border-top: 1px solid cm.$cm-border-divider;
+}
+
+.cm-project-return {
+  margin-top: cm.$cm-space-4;
+}
+
+.cm-account-card,
+.cm-block-title {
+  margin-top: cm.$cm-space-4;
+}
+
+.cm-block-action {
+  margin-top: cm.$cm-space-3;
+}
+
+.cm-legal-paragraph {
+  margin-top: cm.$cm-space-3;
+}
+
+.cm-form-error {
+  display: block;
+  margin-top: cm.$cm-space-3;
+  color: cm.$cm-status-error-fg;
+  font-size: cm.$cm-font-caption-size;
+  line-height: cm.$cm-font-caption-line;
+}
+
+.cm-direction-list,
+.cm-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: cm.$cm-space-2;
+}
+
+.cm-review-actions {
+  margin-top: cm.$cm-space-4;
+}
+
+.cm-review-actions .cm-btn {
+  flex: 1;
+}
+
+.cm-field-control--textarea {
+  align-items: stretch;
+}
+
+.cm-login-page {
+  min-height: 100vh;
+  background: #eff4fd;
+}
+
+.cm-login-nav {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.cm-login-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  min-height: 44px;
+  margin: 0 0 0 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: cm.$cm-text-heading;
+  font-size: cm.$cm-font-detail-size;
+  line-height: cm.$cm-font-detail-line;
+}
+
+.cm-login-back::after {
+  border: 0;
+}
