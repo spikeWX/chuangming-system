@@ -30,6 +30,13 @@
     {
       "path": "pages/applications/review",
       "style": { "navigationBarTitleText": "处理申请" }
+    },
+    {
+      "path": "pages/showcase/index",
+      "style": {
+        "navigationBarTitleText": "CM Glass",
+        "navigationStyle": "custom"
+      }
     }
   ],
   "globalStyle": {

@@ -1,0 +1,40 @@
+.cm-pressable {
+  transition: transform var(--cm-motion-fast, 120ms) var(--cm-ease, ease),
+    background-color var(--cm-motion-fast, 120ms) var(--cm-ease, ease),
+    opacity var(--cm-motion-fast, 120ms) var(--cm-ease, ease);
+}
+
+.cm-pressable.is-pressed {
+  transform: scale(0.98);
+}
+
+.cm-ds--reduce-motion .cm-pressable,
+.cm-ds--reduce-motion .cm-pressable.is-pressed {
+  transition: none;
+  transform: none;
+}
+
+.cm-fade-enter {
+  animation: cm-fade-up var(--cm-motion-base, 200ms) var(--cm-ease, ease);
+}
+
+.cm-ds--reduce-motion .cm-fade-enter {
+  animation: none;
+}
+
+@keyframes cm-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
